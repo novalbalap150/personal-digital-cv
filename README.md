@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Ringkasan Proyek
+## Ringkasan Proyek
 
 Website ini dibangun untuk memenuhi tugas perkuliahan **Manajemen Jaringan Telekomunikasi**, dengan mengadopsi konsep **"Modern Futuristic Technology Portfolio"**. 
 
@@ -17,7 +17,7 @@ Website dirancang dengan estetika bertema teknologi gelap (*dark futuristic*), m
 
 ---
 
-## 🎨 Konsep Desain & Estetika Visual
+## Konsep Desain & Estetika Visual
 
 * **Warna Utama (Dark Mode):** Deep Void Navy (`#050813`), Dark Slate (`#0a1122`), dan Surface Navy (`#0e172c`).
 * **Aksen Futuristik:** Electric Blue (`#3b82f6` / `#2563eb`) dan Neon Cyan (`#00f2fe` / `#38bdf8`).
@@ -31,7 +31,7 @@ Website dirancang dengan estetika bertema teknologi gelap (*dark futuristic*), m
 
 ---
 
-## ⚡ Fitur Interaktif & Fungsionalitas
+## Fitur Interaktif & Fungsionalitas
 
 1. **Dark & Light Mode Switcher:**
    * Pilihan tema disimpan pada `localStorage` browser.
@@ -60,7 +60,7 @@ Website dirancang dengan estetika bertema teknologi gelap (*dark futuristic*), m
 
 ---
 
-## 📂 Struktur File & Folder
+## Struktur File & Folder
 
 ```text
 ├── index.html                   # Berkas utama struktur semantik HTML5
@@ -75,7 +75,7 @@ Website dirancang dengan estetika bertema teknologi gelap (*dark futuristic*), m
 
 ---
 
-## 🚀 Cara Menjalankan Secara Lokal
+## Cara Menjalankan Secara Lokal
 
 Website ini merupakan aplikasi web statis murni sehingga **tidak memerlukan langkah kompilasi atau instalasi dependensi (tanpa npm / node_modules)**.
 
@@ -96,7 +96,7 @@ Jika menggunakan VS Code, pasang ekstensi **Live Server**, klik kanan pada file 
 
 ---
 
-## 🌐 Panduan Publikasi / Deployment
+## Panduan Publikasi / Deployment
 
 ### 1. Publikasi ke GitHub Pages
 1. Inisialisasi git dan buat repositori di GitHub:
@@ -121,7 +121,7 @@ Jika menggunakan VS Code, pasang ekstensi **Live Server**, klik kanan pada file 
 
 ---
 
-## ✏️ Panduan Penyesuaian Data (Customization)
+## Panduan Penyesuaian Data (Customization)
 
 Semua data pada website menggunakan format **placeholder terstruktur** yang mudah dicari dan diganti menggunakan teks editor:
 
